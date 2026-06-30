@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="HTML5, CSS">
+    <meta name="description" content="Formulario del sitio web">
+    <meta name="author" content="Mario Martinez">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos15.css">
+    <title>Ejercicio 15</title>
+</head>
+<body>
+    <div id="contenido">
+        <div id="izquierdo">
+            <h1>INFORMACION DE CONTACTO</h1>
+            <br><br>
+            <address>info.contact@gmail.com</address>
+            <a href="tel">+1(585) 902-8665</a>
+        </div>
+        <div id="derecho">
+            <p>Envia un mensaje</p>
+            <br>
+            <form action="php" method="post">
+                <label for="nombre">Nombres *</label><br>
+                <input type="text" name="nombre" id="nombre" required><br>
+                <label for="telefono">Telefono / Celular</label><br>
+                <input type="tel" name="telefono" id="telefono"><br>
+                <label for="correo">Correo electronico *</label><br>
+                <input type="email" name="correo" id="correo" required><br>
+                <label for="mensaje">Mensaje *</label><br>
+                <textarea name="mensaje" id="mensaje" cols="30" rows="2" required></textarea><br>
+                <input type="submit" value="Enviar Mensaje" id="enviar">
+            </form>
+        </div>
+    </div>
+    <div id="validado">
+        <p>
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img style="border:0;width:88px;height:31px"
+                src="https://jigsaw.w3.org/css-validator/images/vcss"
+                alt="¡CSS Válido!" />
+            </a>
+        </p>
+        <p>
+            <a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img style="border:0;width:88px;height:31px"
+                src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                alt="¡CSS Válido!" />
+            </a>
+        </p>
+    </div>
+</body>
+</html>

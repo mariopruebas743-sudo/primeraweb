@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: rgb(215, 215, 215);
+}
+
+#contenido {
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    margin: 40px 20%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    overflow: hidden;
+}
+
+#izquierdo {
+    width: 32%;
+    background-color: rgb(96, 146, 238);
+    padding: 160px 70px;
+    text-align: center;
+    color: white;
+}
+
+#izquierdo h5 {
+    text-align: left;
+    padding: 4px 0 4px 40px;
+}
+
+#derecho {
+    width: 71%;
+    background-color: white;
+    padding: 30px 40px;
+    text-align: left;
+}
+
+#derecho p {
+    font-size: 25px;
+}
+
+#derecho form input {
+    border: 0;
+    border-bottom: 2px solid rgb(204, 204, 204);
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    outline: none;
+}
+
+#derecho form textarea {
+    border: 0;
+    border-bottom: 2px solid rgb(204, 204, 204);
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    outline: none;
+}
+
+#derecho form input:focus {
+    border-bottom: 2px solid rgb(204, 204, 204);
+}
+
+#derecho form textarea:focus {
+    border-bottom: 2px solid rgb(204, 204, 204);
+}
+
+#derecho #enviar {
+    border-radius: 20px;
+    border: 0;
+    background-color: rgb(96, 146, 238);
+    color: white;
+    float: right;
+    width: 20%;
+}
+
+#enviar {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+#validado {
+    text-align: center;
+}
